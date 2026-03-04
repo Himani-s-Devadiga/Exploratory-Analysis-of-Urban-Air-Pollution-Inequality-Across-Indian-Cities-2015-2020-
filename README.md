@@ -7,7 +7,7 @@ This project performs exploratory data analysis on air quality data from major I
 To analyze spatial and temporal disparities in air pollution levels, identify high-risk cities and months, and derive insights for policy implications.
 
 ## 📦 Dataset  
-- Air Quality Data in India (2015–2020) – sourced from Kaggle. :contentReference[oaicite:2]{index=2}  
+- Air Quality Data in India (2015–2020) – sourced from Kaggle. :https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india
 - Contains AQI and pollutant concentration data across multiple cities.
 
 ## 📊 Key Analyses  
